@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffc014" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffc014" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b3139"/>
+      <stop offset="100%" stop-color="#1a1e25"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="50%" stop-color="#ffc014"/>
+      <stop offset="100%" stop-color="#f7a600"/>
+    </linearGradient>
+    <linearGradient id="coinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#f7a600"/>
+    </linearGradient>
+    <linearGradient id="ethGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a8b5e0"/>
+      <stop offset="100%" stop-color="#627eea"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffc014" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffc014" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ffc014" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes float1 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes float2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes float3 { 0%,100% { transform: translateY(0) translateX(0); } 50% { transform: translateY(-10px) translateX(5px); } }
+    @keyframes pulse { 0%,100% { opacity: 0.4; } 50% { opacity: 0.8; } }
+    @keyframes pulse2 { 0%,100% { opacity: 0.15; r: 180; } 50% { opacity: 0.25; r: 195; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinR { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+    @keyframes dash { to { stroke-dashoffset: 0; } }
+    @keyframes particle { 0%,100% { opacity: 0.15; } 50% { opacity: 0.6; } }
+    @keyframes scaleP { 0%,100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(1.08); opacity: 0.9; } }
+    @keyframes chartDraw { from { stroke-dashoffset: 200; } to { stroke-dashoffset: 0; } }
+    .float1 { animation: float1 4s ease-in-out infinite; }
+    .float2 { animation: float2 3.5s ease-in-out infinite; }
+    .float3 { animation: float3 5s ease-in-out infinite; }
+    .pulse-ring { animation: pulse 3s ease-in-out infinite; }
+    .pulse-bg { animation: pulse2 4s ease-in-out infinite; }
+    .orbit1 { animation: spin 20s linear infinite; transform-origin: 250px 230px; }
+    .orbit2 { animation: spinR 25s linear infinite; transform-origin: 250px 230px; }
+    .particle { animation: particle 2s ease-in-out infinite; }
+    .scale-pulse { animation: scaleP 3s ease-in-out infinite; }
+    .chart-line { stroke-dasharray: 200; stroke-dashoffset: 200; animation: chartDraw 2s ease-out forwards; }
+  </style>
+
+  <!-- Ambient background glows -->
+  <circle cx="250" cy="240" r="200" fill="url(#glow1)"/>
+  <circle cx="160" cy="170" r="130" fill="url(#glow2)"/>
+  <circle class="pulse-bg" cx="250" cy="230" r="180" fill="#ffc014" opacity="0.15" filter="url(#softGlow)"/>
+
+  <!-- Orbit rings -->
+  <g class="orbit1">
+    <circle cx="250" cy="230" r="155" fill="none" stroke="#ffc014" stroke-width="0.5" opacity="0.12" stroke-dasharray="8 12"/>
+  </g>
+  <g class="orbit2">
+    <circle cx="250" cy="230" r="195" fill="none" stroke="#ffc014" stroke-width="0.4" opacity="0.08" stroke-dasharray="5 15"/>
+  </g>
+
+  <!-- Network connection lines -->
+  <line x1="95" y1="155" x2="190" y2="195" stroke="url(#lineGrad)" stroke-width="0.8"/>
+  <line x1="395" y1="130" x2="310" y2="190" stroke="url(#lineGrad)" stroke-width="0.8"/>
+  <line x1="385" y1="330" x2="310" y2="280" stroke="url(#lineGrad)" stroke-width="0.6"/>
+  <line x1="115" y1="355" x2="195" y2="290" stroke="url(#lineGrad)" stroke-width="0.6"/>
+  <line x1="250" y1="60" x2="250" y2="110" stroke="url(#lineGrad)" stroke-width="0.5"/>
+
+  <!-- Main shield -->
+  <path d="M250 100 L345 148 L345 255 C345 330 298 378 250 398 C202 378 155 330 155 255 L155 148 Z" fill="url(#shieldGrad)" stroke="#2b3139" stroke-width="2"/>
+  <!-- Shield outer glow border -->
+  <path class="pulse-ring" d="M250 100 L345 148 L345 255 C345 330 298 378 250 398 C202 378 155 330 155 255 L155 148 Z" fill="none" stroke="#ffc014" stroke-width="1.5" opacity="0.4"/>
+  <!-- Shield inner subtle border -->
+  <path d="M250 115 L332 157 L332 252 C332 320 290 362 250 380 C210 362 168 320 168 252 L168 157 Z" fill="none" stroke="#ffc014" stroke-width="0.5" opacity="0.12"/>
+
+  <!-- Bitcoin coin - main -->
+  <g class="scale-pulse">
+    <circle cx="250" cy="225" r="58" fill="url(#goldGrad)" filter="url(#glow)"/>
+    <circle cx="250" cy="225" r="50" fill="none" stroke="#1e2329" stroke-width="2" opacity="0.25"/>
+    <circle cx="250" cy="225" r="44" fill="none" stroke="#1e2329" stroke-width="0.5" opacity="0.15"/>
+    <!-- B symbol -->
+    <path d="M237 200 L237 250 M237 200 L255 200 C263 200 269 205 269 212 C269 219 263 223 255 223 L237 223 M237 223 L258 223 C267 223 273 228 273 235 C273 242 267 250 258 250 L237 250" stroke="#1e2329" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="243" y1="194" x2="243" y2="200" stroke="#1e2329" stroke-width="4" stroke-linecap="round"/>
+    <line x1="253" y1="194" x2="253" y2="200" stroke="#1e2329" stroke-width="4" stroke-linecap="round"/>
+    <line x1="243" y1="250" x2="243" y2="256" stroke="#1e2329" stroke-width="4" stroke-linecap="round"/>
+    <line x1="253" y1="250" x2="253" y2="256" stroke="#1e2329" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Checkmark badge -->
+  <g class="float2" style="animation-delay: -1s;">
+    <circle cx="250" cy="340" r="22" fill="#1a1e25" stroke="#0ecb81" stroke-width="2"/>
+    <polyline points="240,340 248,348 262,332" fill="none" stroke="#0ecb81" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ETH coin - floating left -->
+  <g class="float1">
+    <circle cx="95" cy="155" r="30" fill="url(#ethGrad)" opacity="0.85" filter="url(#glow)"/>
+    <path d="M95 140 L110 158 L95 150 L80 158 Z" fill="#fff" opacity="0.7"/>
+    <path d="M95 170 L110 158 L95 163 L80 158 Z" fill="#fff" opacity="0.45"/>
+  </g>
+
+  <!-- Dollar coin - floating right -->
+  <g class="float3" style="animation-delay: -2s;">
+    <circle cx="395" cy="130" r="22" fill="url(#coinGrad)" opacity="0.75" filter="url(#glow)"/>
+    <circle cx="395" cy="130" r="16" fill="none" stroke="#1e2329" stroke-width="1" opacity="0.2"/>
+    <text x="395" y="137" text-anchor="middle" fill="#1e2329" font-size="18" font-weight="bold" font-family="Arial" opacity="0.7">$</text>
+  </g>
+
+  <!-- Small coins -->
+  <g class="float2" style="animation-delay: -0.5s;">
+    <circle cx="115" cy="355" r="16" fill="url(#coinGrad)" opacity="0.5"/>
+    <circle cx="115" cy="355" r="10" fill="none" stroke="#1e2329" stroke-width="0.8" opacity="0.15"/>
+  </g>
+  <g class="float1" style="animation-delay: -3s;">
+    <circle cx="385" cy="330" r="20" fill="url(#coinGrad)" opacity="0.55" filter="url(#glow)"/>
+    <text x="385" y="336" text-anchor="middle" fill="#1e2329" font-size="14" font-weight="bold" font-family="Arial" opacity="0.5">$</text>
+  </g>
+
+  <!-- Lock icon - top right -->
+  <g class="float2" style="animation-delay: -1.5s;" transform="translate(370, 60)">
+    <rect x="-14" y="-2" width="28" height="22" rx="4" fill="#1a1e25" stroke="#ffc014" stroke-width="1.5" opacity="0.7"/>
+    <path d="M-7 -2 L-7 -9 C-7 -16 7 -16 7 -9 L7 -2" fill="none" stroke="#ffc014" stroke-width="1.5" opacity="0.7"/>
+    <circle cx="0" cy="8" r="2.5" fill="#ffc014" opacity="0.8"/>
+    <line x1="0" y1="10" x2="0" y2="14" stroke="#ffc014" stroke-width="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- Chart - bottom left -->
+  <g transform="translate(55, 385)" opacity="0.55">
+    <polyline class="chart-line" points="0,40 12,32 28,36 42,18 58,22 72,8 90,12 105,2" fill="none" stroke="#0ecb81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="105" cy="2" r="3.5" fill="#0ecb81" opacity="0.8">
+      <animate attributeName="r" values="3;4.5;3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Chart area fill -->
+    <polygon points="0,40 12,32 28,36 42,18 58,22 72,8 90,12 105,2 105,45 0,45" fill="#0ecb81" opacity="0.08"/>
+  </g>
+
+  <!-- Animated particles -->
+  <circle class="particle" cx="80" cy="250" r="2.5" fill="#ffc014" opacity="0.4" style="animation-delay: 0s;">
+    <animate attributeName="cy" values="250;242;250" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="420" cy="200" r="3" fill="#ffc014" opacity="0.3" style="animation-delay: 0.5s;">
+    <animate attributeName="cy" values="200;190;200" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="350" cy="385" r="2.5" fill="#ffc014" opacity="0.35" style="animation-delay: 1s;">
+    <animate attributeName="cy" values="385;378;385" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="140" cy="95" r="2" fill="#ffc014" opacity="0.3" style="animation-delay: 1.5s;">
+    <animate attributeName="cy" values="95;88;95" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="405" cy="85" r="2" fill="#ffc014" opacity="0.25" style="animation-delay: 0.8s;">
+    <animate attributeName="cx" values="405;410;405" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="65" cy="320" r="1.5" fill="#ffc014" opacity="0.2" style="animation-delay: 2s;">
+    <animate attributeName="cy" values="320;314;320" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="435" cy="275" r="2" fill="#ffc014" opacity="0.3" style="animation-delay: 0.3s;">
+    <animate attributeName="cy" values="275;268;275" dur="2.7s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="250" cy="55" r="2" fill="#ffc014" opacity="0.3">
+    <animate attributeName="r" values="2;3;2" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="175" cy="420" r="1.5" fill="#ffc014" opacity="0.2" style="animation-delay: 1.2s;">
+    <animate attributeName="cy" values="420;414;420" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="particle" cx="330" cy="420" r="1.5" fill="#ffc014" opacity="0.2" style="animation-delay: 0.7s;">
+    <animate attributeName="cx" values="330;336;330" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Orbiting dots on rings -->
+  <g class="orbit1">
+    <circle cx="405" cy="230" r="4" fill="#ffc014" opacity="0.6"/>
+    <circle cx="95" cy="230" r="3" fill="#ffc014" opacity="0.4"/>
+  </g>
+  <g class="orbit2">
+    <circle cx="445" cy="230" r="3" fill="#ffc014" opacity="0.35"/>
+    <circle cx="55" cy="230" r="2.5" fill="#ffc014" opacity="0.25"/>
+  </g>
+</svg>

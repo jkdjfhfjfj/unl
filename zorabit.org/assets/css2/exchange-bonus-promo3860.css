@@ -1,0 +1,311 @@
+.exchange-bonus-promo {
+    --bonus-accent: var(--green, #34e88f);
+    --bonus-accent-strong: #18c974;
+    --bonus-text: var(--words, var(--text, rgba(246, 248, 251, .96)));
+    --bonus-muted: var(--muteds, var(--muted, rgba(169, 179, 192, .86)));
+    color: var(--bonus-text);
+    font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.exchange-bonus-promo--home {
+    width: min(1240px, calc(100% - 40px));
+    margin: 26px auto 58px;
+}
+
+.exchange-bonus-promo__surface {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(230px, 330px);
+    align-items: center;
+    min-height: 360px;
+    overflow: hidden;
+    padding: 48px clamp(32px, 5vw, 72px);
+    border: 1px solid rgba(129, 255, 193, .22);
+    border-radius: 30px;
+    background:
+            linear-gradient(118deg, rgba(52, 232, 143, .13), transparent 42%),
+            radial-gradient(circle at 88% 14%, rgba(115, 99, 255, .20), transparent 34%),
+            linear-gradient(145deg, #11171c 0%, #0b0f13 68%, #11151c 100%);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+.exchange-bonus-promo__surface::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    opacity: .22;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, .32) 1px, transparent 1.3px);
+    background-size: 24px 24px;
+    mask-image: linear-gradient(90deg, transparent 12%, #000 75%);
+}
+
+.exchange-bonus-promo__glow {
+    position: absolute;
+    right: -130px;
+    top: -160px;
+    z-index: -1;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(52, 232, 143, .19), rgba(115, 99, 255, .08) 45%, transparent 70%);
+    filter: blur(6px);
+}
+
+.exchange-bonus-promo__content { position: relative; z-index: 2; max-width: 780px; }
+
+.exchange-bonus-promo__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 16px;
+    padding: 7px 12px;
+    border: 1px solid rgba(52, 232, 143, .26);
+    border-radius: 999px;
+    color: var(--bonus-accent);
+    background: rgba(52, 232, 143, .08);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.exchange-bonus-promo__spark {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--bonus-accent);
+    box-shadow: 0 0 0 5px rgba(52, 232, 143, .10), 0 0 18px rgba(52, 232, 143, .78);
+}
+
+.exchange-bonus-promo__title {
+    max-width: 720px;
+    margin: 0;
+    font-size: clamp(30px, 4vw, 52px);
+    line-height: 1.02;
+    letter-spacing: -.045em;
+    font-weight: 900;
+}
+
+.exchange-bonus-promo__description {
+    max-width: 680px;
+    margin: 18px 0 0;
+    color: var(--bonus-muted);
+    font-size: clamp(15px, 1.4vw, 18px);
+    line-height: 1.7;
+}
+
+.exchange-bonus-promo__features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.exchange-bonus-promo__feature {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, .075);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .035);
+}
+
+.exchange-bonus-promo__feature-icon {
+    display: grid;
+    flex: 0 0 35px;
+    width: 35px;
+    height: 35px;
+    place-items: center;
+    border: 1px solid rgba(52, 232, 143, .20);
+    border-radius: 11px;
+    color: var(--bonus-accent);
+    background: rgba(52, 232, 143, .10);
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.exchange-bonus-promo__feature-icon svg { width: 19px; height: 19px; }
+.exchange-bonus-promo__feature span:last-child { min-width: 0; }
+.exchange-bonus-promo__feature strong,
+.exchange-bonus-promo__feature small { display: block; }
+.exchange-bonus-promo__feature strong { font-size: 13px; line-height: 1.3; }
+.exchange-bonus-promo__feature small { margin-top: 3px; color: var(--bonus-muted); font-size: 10px; line-height: 1.35; }
+
+.exchange-bonus-promo__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 26px;
+}
+
+.exchange-bonus-promo__cta,
+.exchange-bonus-promo__profile-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 20px;
+    border: 1px solid rgba(89, 255, 172, .52);
+    border-radius: 13px;
+    color: #07110c;
+    background: linear-gradient(135deg, var(--bonus-accent), var(--bonus-accent-strong));
+    box-shadow: 0 12px 28px rgba(32, 201, 119, .18);
+    font-size: 13px;
+    font-weight: 900;
+    text-decoration: none;
+    transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+.exchange-bonus-promo__cta:hover,
+.exchange-bonus-promo__profile-cta:hover {
+    color: #07110c;
+    filter: brightness(1.05);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(32, 201, 119, .25);
+}
+
+.exchange-bonus-promo__note { max-width: 360px; color: var(--bonus-muted); font-size: 11px; line-height: 1.5; }
+
+.exchange-bonus-promo__visual {
+    position: relative;
+    justify-self: end;
+    width: min(28vw, 310px);
+    aspect-ratio: 1;
+}
+
+.exchange-bonus-promo__orbit {
+    position: absolute;
+    border: 1px solid rgba(112, 255, 187, .22);
+    border-radius: 50%;
+}
+
+.exchange-bonus-promo__orbit--outer { inset: 3%; animation: bonusOrbit 16s linear infinite; }
+.exchange-bonus-promo__orbit--inner { inset: 22%; border-style: dashed; animation: bonusOrbitReverse 10s linear infinite; }
+
+.exchange-bonus-promo__coin {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, .17);
+    border-radius: 50%;
+    color: #07110c;
+    background: linear-gradient(145deg, #aaffd4, #2bd684);
+    box-shadow: 0 16px 40px rgba(25, 204, 117, .24), inset 0 1px 0 rgba(255, 255, 255, .65);
+    font-weight: 900;
+}
+
+.exchange-bonus-promo__coin--one { inset: 27%; font-size: clamp(34px, 5vw, 62px); }
+.exchange-bonus-promo__coin--two { width: 58px; height: 58px; right: 0; top: 17%; font-size: 30px; animation: bonusFloat 4s ease-in-out infinite; }
+.exchange-bonus-promo__coin--three { width: 48px; height: 48px; left: 3%; bottom: 13%; animation: bonusFloat 4.8s ease-in-out .4s infinite; }
+.exchange-bonus-promo__coin--three svg { width: 23px; height: 23px; }
+
+@keyframes bonusOrbit { to { transform: rotate(360deg); } }
+@keyframes bonusOrbitReverse { to { transform: rotate(-360deg); } }
+@keyframes bonusFloat { 50% { transform: translateY(-9px) rotate(4deg); } }
+
+.exchange-bonus-promo--profile {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    overflow: hidden;
+    padding: 17px 19px;
+    border: 1px solid var(--green-line, rgba(52, 232, 143, .26));
+    border-radius: var(--radius-lg, 24px);
+    background:
+            radial-gradient(circle at 85% -80%, rgba(122, 102, 255, .20), transparent 45%),
+            linear-gradient(115deg, var(--green-soft, rgba(52, 232, 143, .10)), transparent 56%),
+            var(--bg-elevated, #10151a);
+    box-shadow: var(--shadow-soft, 0 12px 26px rgba(0, 0, 0, .18));
+}
+
+.exchange-bonus-promo--profile::after {
+    content: "%";
+    position: absolute;
+    right: 128px;
+    top: -32px;
+    color: rgba(52, 232, 143, .045);
+    font-size: 132px;
+    font-weight: 900;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.exchange-bonus-promo__profile-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border: 1px solid var(--green-line, rgba(52, 232, 143, .26));
+    border-radius: 15px;
+    color: #07110c;
+    background: linear-gradient(145deg, #aaffd4, var(--bonus-accent));
+    box-shadow: 0 10px 25px rgba(32, 201, 119, .17);
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.exchange-bonus-promo__profile-copy { position: relative; z-index: 1; min-width: 0; }
+.exchange-bonus-promo__profile-label { display: block; margin-bottom: 3px; color: var(--bonus-accent); font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+.exchange-bonus-promo__profile-copy h2 { margin: 0; color: var(--bonus-text); font-size: 17px; line-height: 1.3; }
+.exchange-bonus-promo__profile-copy p { margin: 4px 0 0; color: var(--bonus-muted); font-size: 12px; line-height: 1.45; }
+.exchange-bonus-promo__profile-cta { position: relative; z-index: 1; min-height: 40px; padding-inline: 17px; white-space: nowrap; }
+.exchange-bonus-promo__profile-cta--secondary {
+    color: var(--bonus-text);
+    border-color: var(--stroke-strong, rgba(255, 255, 255, .14));
+    background: var(--surface-2, rgba(255, 255, 255, .06));
+    box-shadow: none;
+}
+.exchange-bonus-promo__profile-cta--secondary:hover {
+    color: var(--bonus-text);
+    border-color: var(--green-line, rgba(52, 232, 143, .28));
+    background: var(--green-soft, rgba(52, 232, 143, .10));
+    box-shadow: none;
+}
+
+html[data-theme="light"] .exchange-bonus-promo__surface {
+    border-color: rgba(24, 169, 103, .20);
+    background:
+            linear-gradient(118deg, rgba(32, 185, 119, .13), transparent 42%),
+            radial-gradient(circle at 88% 14%, rgba(115, 99, 255, .12), transparent 34%),
+            linear-gradient(145deg, #ffffff 0%, #f6fbf8 68%, #f7f8ff 100%);
+    box-shadow: 0 24px 60px rgba(24, 54, 42, .12), inset 0 1px 0 #fff;
+}
+
+html[data-theme="light"] .exchange-bonus-promo__feature {
+    border-color: rgba(19, 64, 44, .10);
+    background: rgba(255, 255, 255, .66);
+}
+
+@media (max-width: 900px) {
+    .exchange-bonus-promo__surface { grid-template-columns: 1fr; min-height: 0; }
+    .exchange-bonus-promo__visual { display: none; }
+}
+
+@media (max-width: 680px) {
+    .exchange-bonus-promo--home { width: min(100% - 24px, 1240px); margin: 16px auto 38px; }
+    .exchange-bonus-promo__surface { padding: 28px 20px; border-radius: 23px; }
+    .exchange-bonus-promo__title { font-size: clamp(27px, 9vw, 38px); }
+    .exchange-bonus-promo__description { margin-top: 14px; font-size: 14px; line-height: 1.6; }
+    .exchange-bonus-promo__features { grid-template-columns: 1fr; margin-top: 20px; }
+    .exchange-bonus-promo__feature { padding: 10px 12px; }
+    .exchange-bonus-promo__actions { align-items: stretch; flex-direction: column; margin-top: 20px; }
+    .exchange-bonus-promo__cta { width: 100%; }
+    .exchange-bonus-promo__note { max-width: none; text-align: center; }
+    .exchange-bonus-promo--profile { grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 15px; border-radius: 20px; }
+    .exchange-bonus-promo__profile-icon { width: 43px; height: 43px; border-radius: 13px; }
+    .exchange-bonus-promo__profile-cta { grid-column: 1 / -1; width: 100%; }
+    .exchange-bonus-promo--profile::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .exchange-bonus-promo__orbit,
+    .exchange-bonus-promo__coin { animation: none !important; }
+    .exchange-bonus-promo__cta,
+    .exchange-bonus-promo__profile-cta { transition: none; }
+}

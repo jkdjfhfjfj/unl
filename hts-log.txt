@@ -1,0 +1,27 @@
+HTTrack3.52-0 launched on Mon, 14 Dec 2026 11:30:28 at https://zorabit.org +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(httrack -@i4 -O1 /storage/emulated/0/HTTrack/Websites/unl https://zorabit.org +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar -%k -%P -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l en,* -u1 -s2 -%s -%u -%f -D -a -K0 -H0 -p3 -N0 )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:39:40	Info: 	Retry after error -2 (Receive Time Out) at link https://zorabit.org/assets/img/coins/QTUM.png (from https://zorabit.org/profile/trading)
+11:39:43	Error: 	"Not Found" (404) at link https://zorabit.org/tools/tools/market-screener (from https://zorabit.org/tools/market-cap)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/cdn-cgi/l/email-protection (from https://zorabit.org/info)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/img/hitsBg.df8f4e4.svg (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/assets/img/desktopCalc2.535dc55.webp (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/assets/img/tokenListingBgMobile.d81f581.jpg (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/img/mapsBgMobile.0058d29.png (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/assets/img/stars.6dbceee.png (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/assets/assets/img/mobileBanner2.db0e223.webp (from https://zorabit.org/assets/css/root.css)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/qrcode.svg (from https://zorabit.org/assets/js/noti.js)
+11:39:44	Error: 	"Not Found" (404) at link https://zorabit.org/antiphishing.svg (from https://zorabit.org/assets/js/noti.js)
+
+HTTrack Website Copier/3.52-0 mirror complete in 9 minutes 16 seconds : 548 links scanned, 532 files written (97198034 bytes overall) [17765912 bytes received at 31953 bytes/sec], 92141905 bytes transferred using HTTP compression in 361 files, ratio 11%, 27.0 requests per connection
+(14 errors, 0 warnings, 1 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
